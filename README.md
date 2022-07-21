@@ -3,6 +3,7 @@
 - [x] - automatically re-adds the person if they leave the group
 # How to use
 
+`git clone https://github.com/x9o/grouplocker.git`
 
 Input token or custom prefix (if you want)
 
