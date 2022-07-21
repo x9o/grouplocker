@@ -10,3 +10,4 @@ Run setup.bat > Run start.bat
 
 *lock on/off
 
+#Screenshot
