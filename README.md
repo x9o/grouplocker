@@ -8,7 +8,7 @@
 Input token or custom prefix (if you want)
 
 Run setup.bat > Run start.bat
-
-*lock on/off
+ 
+type *lock on/off in chat :)
 
 # Screenshot
