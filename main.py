@@ -36,7 +36,7 @@ def Init():
         return
 
 Astraa = discord.Client()
-Astraa = commands.Bot(description='random thing i made', command_prefix=prefix, self_bot=True)
+Astraa = commands.Bot(description='grouplocker', command_prefix=prefix, self_bot=True)
 Astraa.Locker = False
 
 @Astraa.event
